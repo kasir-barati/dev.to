@@ -2,7 +2,7 @@
 
 # Article index
 
-27 article(s) in this repository, 27 published to [dev.to/kanywst](https://dev.to/kanywst), across 5 series.
+28 article(s) in this repository, 28 published to [dev.to/kanywst](https://dev.to/kanywst), across 6 series.
 
 ## Series
 
@@ -50,6 +50,12 @@
 | Article | Tags | Published | Engagement | Source |
 | --- | --- | --- | --- | --- |
 | JSONB Fields in PostgreSQL & Prisma | `postgres`, `prisma`, `databasedesign` | pending |  | [src](./articles/databas-design/jsonb-fields-in-postgres-and-prisma.md) |
+
+### Graphql (1)
+
+| Article | Tags | Published | Engagement | Source |
+| --- | --- | --- | --- | --- |
+| Do you need to sign a Relay pagination cursor? | `graphql`, `relay`, `go`, `nestjs` | pending |  | [src](./articles/graphql/relay-cursor-signing.md) |
 
 ### Iac (1)
 
