@@ -1,14 +1,16 @@
 ---
-title: NodeJS for Speed, Go for Scale? A Pragmatic Perspective
+title: 'NodeJS for Speed, Go for Scale? A Pragmatic Perspective'
 published: true
-description: I love NodeJS for how fast I can iterate, build and how easy it is to pick up and start building with it. But when it comes to scaling it up I am fond of Golang at the moment. So here I talk about what I think and what I love about both programming languages.
+description: 'I love NodeJS for how fast I can iterate, build and how easy it is to pick up and start building with it. But when it comes to scaling it up I am fond of Golang at the moment. So here I talk about what I think and what I love about both programming languages.'
 tags:
   - node
   - golang
   - refactor
   - tradeoff
-cover_image: "https://raw.githubusercontent.com/kasir-barati/dev.to/refs/heads/main/articles/system-design/assets/nodejs-for-speed-go-for-scale/cover.png"
+cover_image: 'https://raw.githubusercontent.com/kasir-barati/dev.to/refs/heads/main/articles/system-design/assets/nodejs-for-speed-go-for-scale/cover.png?v=6e83736'
 series: System Design
+id: 5407446
+date: '2026-12-29T17:47:59Z'
 ---
 
 ## tl;dr
