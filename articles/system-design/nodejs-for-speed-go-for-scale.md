@@ -81,7 +81,7 @@ There are some very good reasons for that:
 
 I wouldn't dismiss NodeJS just because it has some shortcomings. Sometimes getting something working quickly is exactly what you need.
 
-## The Most Important Thing: DON'T SKIP TESTS!
+## The Most Important Thing: DON'T SKIP TESTS
 
 This is probably the biggest takeaway from my experience. Just because you want to iterate quickly doesn't mean you should neglect automated testing. In fact, I'd argue that the faster you want to move, the more important your tests become. I strongly recommend investing in both:
 
@@ -116,20 +116,18 @@ And when the time comes to move to a different technology, you'll be glad you in
 
 Follow me:
 
-- Portfolio: https://kasir-barati.github.io
-- Dev.to: https://dev.to/kasir-barati
-- Medium: https://medium.com/@kasir.barati
-- Blogger: https://kasir-barati.blogspot.com
-- Aparat: https://www.aparat.com/node.js.developers.kh
-- YouTube: https://www.youtube.com/@kasir-barati
-- Dailymotion: https://www.dailymotion.com/user/kasir-barati
-- Facebook: https://www.facebook.com/kasirbarati
-- LinkedIn: https://www.linkedin.com/in/kasir-barati
-- X: https://x.com/kasir_barati
-- Reddit: https://www.reddit.com/user/m-jawad-b-khorasani
-- TikTok: https://www.tiktok.com/@kasir_barai
-- Instagram: https://www.instagram.com/node.js.developers.kh
-- GitHub: https://github.com/kasir-barati
-- Stackoverflow: https://stackoverflow.com/users/kasir-barati
-
-#nodejs #golang #programming #coding #performance #refactor #testing #automation #mvp #prototyping
+- Portfolio: <https://kasir-barati.github.io>
+- Dev.to: <https://dev.to/kasir-barati>
+- Medium: <https://medium.com/@kasir.barati>
+- Blogger: <https://kasir-barati.blogspot.com>
+- Aparat: <https://www.aparat.com/node.js.developers.kh>
+- YouTube: <https://www.youtube.com/@kasir-barati>
+- Dailymotion: <https://www.dailymotion.com/user/kasir-barati>
+- Facebook: <https://www.facebook.com/kasirbarati>
+- LinkedIn: <https://www.linkedin.com/in/kasir-barati>
+- X: <https://x.com/kasir_barati>
+- Reddit: <https://www.reddit.com/user/m-jawad-b-khorasani>
+- TikTok: <https://www.tiktok.com/@kasir_barai>
+- Instagram: <https://www.instagram.com/node.js.developers.kh>
+- GitHub: <https://github.com/kasir-barati>
+- Stackoverflow: <https://stackoverflow.com/users/kasir-barati>
