@@ -112,6 +112,8 @@ And when the time comes to move to a different technology, you'll be glad you in
 
 **Build fast. Test thoroughly. Refactor with confidence.**
 
+I talked about it here: https://youtube.com/live/71Rm6jHpRoQ
+
 ---
 
 Follow me:
